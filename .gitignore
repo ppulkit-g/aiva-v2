@@ -2,5 +2,6 @@
 .env
 aiva.db
 secrets/
+**/google-services.json
 __pycache__/
 *.pyc
