@@ -1,0 +1,6 @@
+.venv/
+.env
+aiva.db
+secrets/
+__pycache__/
+*.pyc
